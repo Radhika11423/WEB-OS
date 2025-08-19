@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>WEB-os</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Icons -->
+<div class="icon" onclick="openApp('https://www.youtube.com')">
+    <img src="3670147.png" alt="youtube" class="small">
+    <p>YouTube</p>
+</div>
+
+    <div class="icon" onclick="openApp('https://www.google.com')">
+    <img src="download.jpeg" alt="google" class="small">
+    <p>Google</p>
+    </div><br>
+
+    <div class="icon" onclick="openApp('https://web.whatsapp.com')">
+    <img src="sm_5b321c99945a2 (1).jpg" alt="Whatsapp" class="small">
+    <p>Whatsapp</p>
+    </div>
+
+    <div class="icon" onclick="openApp('https://docs.google.com')">
+    <img src="png-clipart-google-docs-g-suite-document-computer-icons-google-blue-angle-thumbnail.png" alt="Docs" class="small">
+    <p>Docs</p>
+    </div>
+  <!-- Notes App -->
+  <div class="window" id="notes" onmousedown="dragStart(event, 'notes')">
+    <div class="title-bar">
+      <span>Notes</span>
+      <button onclick="closeWindow('notes')">×</button>
+    </div>
+    <textarea placeholder="Type your note..."></textarea>
+  </div>
+
+  <!-- Calculator App -->
+  <div class="window" id="calculator" onmousedown="dragStart(event, 'calculator')">
+    <div class="title-bar">
+      <span>Calculator</span>
+      <button onclick="closeWindow('calculator')">×</button>
+    </div>
+    <div id="calcScreen">0</div>
+    <div class="calc-buttons">
+      <button onclick="clearCalc()">C</button>
+      <button onclick="append('2')">2</button>
+      <button onclick="append('3')">3</button>
+      <button onclick="append('/')">÷</button>
+      <button onclick="append('4')">4</button>
+      <button onclick="append('5')">5</button>
+      <button onclick="append('6')">6</button>
+      <button onclick="append('*')">×</button>
+      <button onclick="append('7')">7</button>
+      <button onclick="append('8')">8</button>
+      <button onclick="append('9')">9</button>
+      <button onclick="append('-')">-</button>
+      <button onclick="append('0')">0</button>
+      <button onclick="calculate()">=</button>
+      <button onclick="append('+')">+</button>
+      <button onclick="append('1')">1</button>
+    </div>
+  </div>
+
+  <!-- Taskbar -->
+  <div class="taskbar">
+    <button onclick="openWindow('notes')">📝</button>
+    <button onclick="openWindow('calculator')">🧮</button>
+    <div class="clock" id="clock">00:00:00</div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>

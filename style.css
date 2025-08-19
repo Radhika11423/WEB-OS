@@ -1,0 +1,137 @@
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: url("wp2757874.gif") no-repeat center center fixed;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-wrap: wrap;
+    height: 100vh;
+  }
+  .icon {
+    width: 80px;
+    display: inline-block;
+    text-align: center;
+    margin: 20px;
+    cursor: pointer;
+  }
+  .icon img.small {
+    width: 50px;
+    height: 50px;
+    border-radius: 20px;
+    transition: transform 0.2s;
+  }
+  .icon img:hover {
+    transform: scale(1.1);
+  }
+  .small {
+    width: 80px;
+    height: 80px;
+  }
+  .medium {
+    width: 120px;
+    height: 120px;
+  }
+  .big {
+    width: 200px;
+    height: 200px;
+  }
+  .window {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    width: 250px;
+    height: 200px;
+    background: #fff;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+    padding: 15px;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.3);
+    margin: 20px;
+    display: none;
+  }
+  
+  .title-bar {
+    background: #eee;
+    padding: 5px;
+    display: flex;
+    justify-content: space-between;
+    font-weight: bold;
+  }
+  .title-bar .title {
+    font-weight: bold;
+  }
+  .close-btn {
+    background: red;
+    border: none;
+    color: white;
+    font-weight: bold;
+    padding: 2px 8px;
+    cursor: pointer;
+    border-radius: 4px;
+  }
+  .content {
+    padding: 10px;
+  }
+  
+  .title-bar button {
+    border: none;
+    background: transparent;
+    font-size: 18px;
+    cursor: pointer;
+  }
+  
+  textarea {
+    width: 80%;
+    height: 150px;
+    border: none;
+    outline: none;
+    padding: 10px;
+    resize: none;
+  }
+  
+  .calc-screen {
+    padding: 10px;
+    text-align: right;
+    font-size: 20px;
+    background: #fafafa;
+  }
+  
+  .calc-buttons {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+  }
+  
+  .calc-buttons button {
+    padding: 15px;
+    font-size: 6px;
+    cursor: pointer;
+  }
+  
+  .taskbar {
+    position: fixed;
+    bottom: 0;
+    left: 0;
+    right: 0;
+    background: #333;
+    display: flex;
+    align-items: center;
+    padding: 5px 10px;
+  }
+  
+  .taskbar button {
+    background: none;
+    border: none;
+    font-size: 20px;
+    margin-right: 10px;
+    cursor: pointer;
+    color: white;
+  }
+  
+  .clock {
+    margin-left: auto;
+    color: white;
+    font-size: 18px;
+  }
+  
